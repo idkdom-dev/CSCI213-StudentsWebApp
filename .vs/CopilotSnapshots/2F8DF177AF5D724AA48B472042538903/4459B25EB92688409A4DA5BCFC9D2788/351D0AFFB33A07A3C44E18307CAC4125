@@ -1,0 +1,39 @@
+﻿@page "/courses"
+@using StudentsWebApp.Models
+
+<h3>Manage Courses</h3>
+<button type="button" class="btn btn-primary mb-3" onclick="coursesApi.add()">Add Course</button>
+
+<table class="table">
+    <thead><tr><th>Id</th><th>Title</th><th>Credits</th><th></th></tr></thead>
+    <tbody>
+        @foreach (var c in courses)
+        {
+            <tr>
+                <td>@c.Id</td>
+                <td>@c.Title</td>
+                <td>@c.Credits</td>
+                <td>
+                    <button type="button" class="btn btn-sm btn-secondary" onclick="coursesApi.edit(@c.Id, '@c.Title', '@c.Credits')">Edit</button>
+                    <button type="button" class="btn btn-sm btn-danger" onclick="coursesApi.delete(@c.Id)">Delete</button>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@code {
+    private List<Course> courses = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        await Reload();
+    }
+
+    [Inject] private StudentsWebApp.Services.CourseService CourseService { get; set; }
+
+    private async Task Reload()
+    {
+        courses = await CourseService.GetAllAsync();
+    }
+}

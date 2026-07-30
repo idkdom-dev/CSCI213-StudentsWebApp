@@ -1,0 +1,58 @@
+﻿@page "/students"
+@using StudentsWebApp.Models
+@inject StudentsWebApp.Services.StudentService StudentService
+
+<h3>Manage Students</h3>
+
+<button class="btn btn-primary" @onclick="ShowAdd">Add Student</button>
+
+<StudentForm @ref="form" OnSaved="Reload" />
+
+<table class="table">
+    <thead>
+        <tr><th>Id</th><th>Name</th><th></th></tr>
+    </thead>
+    <tbody>
+        @foreach (var s in students)
+        {
+            <tr>
+                <td>@s.Id</td>
+                <td>@s.FirstName @s.LastName</td>
+                <td>
+                    <button class="btn btn-sm btn-secondary" @onclick="() => Edit(s.Id)">Edit</button>
+                    <button class="btn btn-sm btn-danger" @onclick="() => Delete(s.Id)">Delete</button>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@code {
+    private List<Student> students = new();
+    private StudentForm form;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await Reload();
+    }
+
+    private async Task Reload()
+    {
+        students = await StudentService.GetAllAsync();
+        StateHasChanged();
+    }
+
+    private void ShowAdd() => form.Show(new Student());
+
+    private async Task Edit(int id)
+    {
+        var s = await StudentService.GetByIdAsync(id);
+        form.Show(s);
+    }
+
+    private async Task Delete(int id)
+    {
+        await StudentService.DeleteAsync(id);
+        await Reload();
+    }
+}

@@ -1,0 +1,20 @@
+﻿(function(){
+  try {
+    function check(){
+      if(window.Blazor && typeof window.Blazor.start === 'function'){
+        console.log('[Blazor Debug] Blazor.start exists');
+      } else if(window.Blazor){
+        console.log('[Blazor Debug] Blazor exists but start missing', window.Blazor);
+      } else {
+        console.log('[Blazor Debug] Blazor global not found yet');
+      }
+    }
+    window.addEventListener('load', function(){
+      check();
+      setTimeout(check, 1000);
+      setTimeout(check, 3000);
+    });
+    setTimeout(check, 500);
+    console.log('[Blazor Debug] installed');
+  } catch(e){ console.error('[Blazor Debug] error', e); }
+})();

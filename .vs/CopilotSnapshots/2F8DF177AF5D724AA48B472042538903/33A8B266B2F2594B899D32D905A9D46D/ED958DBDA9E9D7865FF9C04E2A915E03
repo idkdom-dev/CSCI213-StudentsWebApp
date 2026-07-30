@@ -1,0 +1,44 @@
+﻿@using StudentsWebApp.Models
+@inject StudentsWebApp.Services.CourseService CourseService
+
+<div class="course-form" style="margin-top:1rem" hidden="@(!visible)">
+    <h4>@(model?.Id == 0 ? "Add Course" : "Edit Course")</h4>
+    <div class="mb-2">
+        <label>Title</label>
+        <input class="form-control" @bind="model.Title" />
+    </div>
+    <div class="mb-2">
+        <label>Credits</label>
+        <input type="number" class="form-control" @bind="model.Credits" />
+    </div>
+    <button class="btn btn-primary" @onclick="Save">Save</button>
+    <button class="btn btn-secondary" @onclick="Hide">Cancel</button>
+</div>
+
+@code {
+    private bool visible;
+    private Course model = new();
+
+    public EventCallback OnSaved { get; set; }
+
+    public void Show(Course c)
+    {
+        model = c ?? new Course();
+        visible = true;
+        StateHasChanged();
+    }
+
+    public void Hide() => visible = false;
+
+    private async Task Save()
+    {
+        if (model.Id == 0)
+            await CourseService.AddAsync(model);
+        else
+            await CourseService.UpdateAsync(model);
+
+        visible = false;
+        if (OnSaved.HasDelegate)
+            await OnSaved.InvokeAsync();
+    }
+}

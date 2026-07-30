@@ -1,0 +1,3 @@
+C:\Users\dom46\Desktop\CSCI213\StudentsWebApp\wwwroot\js\blazor-debug.js
+C:\Users\dom46\Desktop\CSCI213\StudentsWebApp\wwwroot\js\click-debug.js
+C:\Users\dom46\Desktop\CSCI213\StudentsWebApp\wwwroot\js\connection-debug.js

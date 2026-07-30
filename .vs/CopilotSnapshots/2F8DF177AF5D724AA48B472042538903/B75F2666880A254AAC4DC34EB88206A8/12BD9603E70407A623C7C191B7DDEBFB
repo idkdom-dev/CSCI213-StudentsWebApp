@@ -1,0 +1,25 @@
+﻿(function(){
+  try {
+    function ping(){
+      fetch('/api/ping', { method: 'POST' }).then(r=>r.json()).then(d=>console.log('[Click Debug] ping result', d)).catch(e=>console.error('[Click Debug] ping error', e));
+    }
+
+    function attach(){
+      console.log('[Click Debug] attaching listeners');
+      document.querySelectorAll('button').forEach(b=>{
+        if(!b.dataset.clickDebug){
+          b.addEventListener('click', ()=>{
+            console.log('[Click Debug] button clicked', b.innerText);
+            ping();
+          });
+          b.dataset.clickDebug = '1';
+        }
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', attach);
+    // also try attaching periodically in case DOM changes
+    setInterval(attach, 1000);
+    console.log('[Click Debug] installed');
+  } catch(ex){ console.error('[Click Debug] failed', ex); }
+})();

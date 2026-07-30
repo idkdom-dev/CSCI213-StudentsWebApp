@@ -1,0 +1,19 @@
+﻿(function(){
+  try {
+    const OriginalWebSocket = window.WebSocket;
+    window.WebSocket = function(url, protocols){
+      console.log('[WS Debug] creating WebSocket', url, protocols);
+      const ws = protocols ? new OriginalWebSocket(url, protocols) : new OriginalWebSocket(url);
+      ws.addEventListener('open', () => console.log('[WS Debug] open', url));
+      ws.addEventListener('close', (e) => console.log('[WS Debug] close', url, e));
+      ws.addEventListener('error', (e) => console.log('[WS Debug] error', url, e));
+      ws.addEventListener('message', (m) => console.log('[WS Debug] message', url, m));
+      return ws;
+    };
+    window.WebSocket.prototype = OriginalWebSocket.prototype;
+    console.log('[WS Debug] WebSocket wrapper installed');
+  }
+  catch (ex) {
+    console.error('[WS Debug] Failed to install WebSocket wrapper', ex);
+  }
+})();

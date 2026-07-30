@@ -1,0 +1,37 @@
+@page "/students"
+@using StudentsWebApp.Models
+@inject StudentsWebApp.Services.StudentService StudentService
+@inject StudentsWebApp.Services.StudentService StudentService
+
+<h3>Manage Students</h3>
+
+<button type="button" class="btn btn-primary mb-3" onclick="studentsApi.add()">Add Student</button>
+
+<table class="table">
+    <thead>
+        <tr><th>Id</th><th>Name</th><th></th></tr>
+    </thead>
+    <tbody>
+        @foreach (var s in students)
+        {
+            <tr>
+                <td>@s.Id</td>
+                <td>@s.FirstName @s.LastName</td>
+                <td>
+                    <button type="button" class="btn btn-sm btn-secondary" onclick="studentsApi.edit(@s.Id, '@s.FirstName', '@s.LastName')">Edit</button>
+                    <button type="button" class="btn btn-sm btn-danger" onclick="studentsApi.delete(@s.Id)">Delete</button>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@code {
+    private List<Student> students = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        // load initial data on the server so the page is prerendered with students
+        students = await StudentService.GetAllAsync();
+    }
+}

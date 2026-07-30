@@ -1,0 +1,96 @@
+﻿@page "/courses"
+@using StudentsWebApp.Models
+@inject StudentsWebApp.Services.CourseService CourseService
+
+<h3>Manage Courses</h3>
+<button class="btn btn-primary mb-3" @onclick="BeginAdd">Add Course</button>
+
+@if (isEditing)
+{
+    <EditForm Model="editingCourse" OnValidSubmit="Save">
+        <DataAnnotationsValidator />
+        <ValidationSummary />
+        <div class="mb-2">
+            <label>Title</label>
+            <InputText class="form-control" @bind-Value="editingCourse.Title" />
+        </div>
+        <div class="mb-2">
+            <label>Credits</label>
+            <InputNumber class="form-control" @bind-Value="editingCourse.Credits" />
+        </div>
+        <button type="submit" class="btn btn-primary">Save</button>
+        <button type="button" class="btn btn-secondary ms-2" @onclick="Cancel">Cancel</button>
+    </EditForm>
+}
+
+<table class="table">
+    <thead><tr><th>Id</th><th>Title</th><th>Credits</th><th></th></tr></thead>
+    <tbody>
+        @foreach (var c in courses)
+        {
+            <tr>
+                <td>@c.Id</td>
+                <td>@c.Title</td>
+                <td>@c.Credits</td>
+                <td>
+                    <button class="btn btn-sm btn-secondary" @onclick="() => BeginEdit(c)">Edit</button>
+                    <button class="btn btn-sm btn-danger" @onclick="() => Delete(c.Id)">Delete</button>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@code {
+    private List<Course> courses = new();
+    private bool isEditing;
+    private Course editingCourse = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        await Reload();
+    }
+
+    private async Task Reload() { courses = await CourseService.GetAllAsync(); }
+
+    private void BeginAdd()
+    {
+        editingCourse = new Course();
+        isEditing = true;
+    }
+
+    private void BeginEdit(Course c)
+    {
+        editingCourse = new Course { Id = c.Id, Title = c.Title, Credits = c.Credits };
+        isEditing = true;
+    }
+
+    private async Task Save()
+    {
+        if (editingCourse.Id == 0)
+            await CourseService.AddAsync(editingCourse);
+        else
+            await CourseService.UpdateAsync(editingCourse);
+
+        isEditing = false;
+        await Reload();
+    }
+
+    private void Cancel() => isEditing = false;
+
+    private async Task Delete(int id)
+    {
+        if (await ConfirmDelete())
+        {
+            await CourseService.DeleteAsync(id);
+            await Reload();
+        }
+    }
+
+    [Inject] private IJSRuntime JS { get; set; }
+
+    private async Task<bool> ConfirmDelete()
+    {
+        return await JS.InvokeAsync<bool>("confirm", "Are you sure you want to delete this item?");
+    }
+}

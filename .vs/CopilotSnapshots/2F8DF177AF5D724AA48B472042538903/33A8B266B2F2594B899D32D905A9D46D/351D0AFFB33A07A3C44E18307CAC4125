@@ -1,0 +1,40 @@
+﻿@page "/courses"
+@using StudentsWebApp.Models
+@inject StudentsWebApp.Services.CourseService CourseService
+
+<h3>Manage Courses</h3>
+<button class="btn btn-primary" @onclick="ShowAdd">Add Course</button>
+<CourseForm @ref="form" OnSaved="Reload" />
+
+<table class="table">
+    <thead><tr><th>Id</th><th>Title</th><th>Credits</th><th></th></tr></thead>
+    <tbody>
+        @foreach (var c in courses)
+        {
+            <tr>
+                <td>@c.Id</td>
+                <td>@c.Title</td>
+                <td>@c.Credits</td>
+                <td>
+                    <button class="btn btn-sm btn-secondary" @onclick="() => Edit(c.Id)">Edit</button>
+                    <button class="btn btn-sm btn-danger" @onclick="() => Delete(c.Id)">Delete</button>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@code {
+    private List<Course> courses = new();
+    private CourseForm form;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await Reload();
+    }
+
+    private async Task Reload() { courses = await CourseService.GetAllAsync(); }
+    private void ShowAdd() => form.Show(new Course());
+    private async Task Edit(int id) { var c = await CourseService.GetByIdAsync(id); form.Show(c); }
+    private async Task Delete(int id) { await CourseService.DeleteAsync(id); await Reload(); }
+}

@@ -1,0 +1,6 @@
+﻿<nav class="nav flex-column">
+    <NavLink class="nav-link" href="/" Match="NavLinkMatch.All">Home</NavLink>
+    <NavLink class="nav-link" href="/students">Students</NavLink>
+    <NavLink class="nav-link" href="/courses">Courses</NavLink>
+    <NavLink class="nav-link" href="/enrollments">Enrollments</NavLink>
+</nav>

@@ -1,0 +1,14 @@
+wwwroot\app.css
+wwwroot\css\site.css
+wwwroot\images\welcome-banner.svg
+wwwroot\js\crud.js
+Components\Layout\ReconnectModal.razor.js
+C:\Users\dom46\.nuget\packages\microsoft.aspnetcore.app.internal.assets\10.0.10\build\..\_framework\blazor.web.js
+C:\Users\dom46\.nuget\packages\microsoft.aspnetcore.app.internal.assets\10.0.10\build\..\_framework\blazor.server.js
+C:\Users\dom46\Desktop\CSCI213\StudentsWebApp\wwwroot\app.css
+C:\Users\dom46\Desktop\CSCI213\StudentsWebApp\wwwroot\css\site.css
+C:\Users\dom46\Desktop\CSCI213\StudentsWebApp\wwwroot\images\welcome-banner.svg
+C:\Users\dom46\Desktop\CSCI213\StudentsWebApp\wwwroot\js\crud.js
+C:\Users\dom46\Desktop\CSCI213\StudentsWebApp\Components\Layout\ReconnectModal.razor.js
+C:\Users\dom46\.nuget\packages\microsoft.aspnetcore.app.internal.assets\10.0.10\_framework\blazor.web.js
+C:\Users\dom46\.nuget\packages\microsoft.aspnetcore.app.internal.assets\10.0.10\_framework\blazor.server.js

@@ -1,0 +1,15 @@
+﻿@inherits LayoutComponentBase
+
+<div class="page">
+    <div class="sidebar">
+        <NavMenu />
+    </div>
+    <div class="main">
+        <div class="topbar">
+            <h2>Students Web App</h2>
+        </div>
+        <div class="content px-4">
+            @Body
+        </div>
+    </div>
+</div>

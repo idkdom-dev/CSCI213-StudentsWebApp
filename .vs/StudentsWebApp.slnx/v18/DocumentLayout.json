@@ -1,0 +1,519 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\services\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:services\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\services\\enrollmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:services\\enrollmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dom46\\.copilot\\plans\\plan-scaffold-studentswebapp-(full-blazor-code-first).md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|MarkdownSecurePreview"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\models\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:models\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\data\\studentsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:data\\studentsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\pages\\students\\managestudents.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:pages\\students\\managestudents.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\pages\\students\\studentform.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:pages\\students\\studentform.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\pages\\courses\\managecourses.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:pages\\courses\\managecourses.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\pages\\courses\\courseform.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:pages\\courses\\courseform.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\pages\\enrollments\\enrollmentpage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:pages\\enrollments\\enrollmentpage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\shared\\components\\searchbox.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:shared\\components\\searchbox.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\wwwroot\\images\\welcome-banner.svg||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:wwwroot\\images\\welcome-banner.svg||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\studentswebapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:studentswebapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\migrations\\20260730214200_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:migrations\\20260730214200_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\migrations\\20260730214200_initialcreate.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:migrations\\20260730214200_initialcreate.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\wwwroot\\js\\crud.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:wwwroot\\js\\crud.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|c:\\users\\dom46\\desktop\\csci213\\studentswebapp\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B36C81FA-6127-48B0-9772-C7C050B3A871}|StudentsWebApp.csproj|solutionrelative:controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CourseService.cs",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Services\\CourseService.cs",
+              "RelativeDocumentMoniker": "Services\\CourseService.cs",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Services\\CourseService.cs",
+              "RelativeToolTip": "Services\\CourseService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAYwCQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T21:02:42.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Services\\StudentService.cs",
+              "RelativeDocumentMoniker": "Services\\StudentService.cs",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Services\\StudentService.cs",
+              "RelativeToolTip": "Services\\StudentService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAYwCQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T21:02:31.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "crud.js",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\wwwroot\\js\\crud.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\crud.js",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\wwwroot\\js\\crud.js",
+              "RelativeToolTip": "wwwroot\\js\\crud.js",
+              "ViewState": "AgIAACoAAAAAAAAAAIBJwEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-07-30T22:52:58.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T22:53:55.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CoursesController.cs",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Controllers\\CoursesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CoursesController.cs",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Controllers\\CoursesController.cs",
+              "RelativeToolTip": "Controllers\\CoursesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T22:54:07.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAABMAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-30T22:11:04.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EnrollmentService.cs",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Services\\EnrollmentService.cs",
+              "RelativeDocumentMoniker": "Services\\EnrollmentService.cs",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Services\\EnrollmentService.cs",
+              "RelativeToolTip": "Services\\EnrollmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T21:02:55.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20260730214200_InitialCreate.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Migrations\\20260730214200_InitialCreate.Designer.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260730214200_InitialCreate.Designer.cs",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Migrations\\20260730214200_InitialCreate.Designer.cs",
+              "RelativeToolTip": "Migrations\\20260730214200_InitialCreate.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T21:42:30.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20260730214200_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Migrations\\20260730214200_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260730214200_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Migrations\\20260730214200_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260730214200_InitialCreate.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T21:42:21.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "Components\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAACMAAAAAAAAAAABBwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-30T21:29:53.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Components\\App.razor",
+              "RelativeDocumentMoniker": "Components\\App.razor",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Components\\App.razor",
+              "RelativeToolTip": "Components\\App.razor",
+              "ViewState": "AgIAABQAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-30T21:30:03.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "plan-scaffold-studentswebapp-(full-blazor-code-first).md [Preview]",
+              "DocumentMoniker": "C:\\Users\\dom46\\.copilot\\plans\\plan-scaffold-studentswebapp-(full-blazor-code-first).md",
+              "RelativeDocumentMoniker": "..\\..\\..\\.copilot\\plans\\plan-scaffold-studentswebapp-(full-blazor-code-first).md",
+              "ToolTip": "C:\\Users\\dom46\\.copilot\\plans\\plan-scaffold-studentswebapp-(full-blazor-code-first).md [Preview]",
+              "RelativeToolTip": "..\\..\\..\\.copilot\\plans\\plan-scaffold-studentswebapp-(full-blazor-code-first).md [Preview]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-07-30T21:07:23.736Z",
+              "EditorCaption": " [Preview]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "StudentsWebApp",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\StudentsWebApp.csproj",
+              "RelativeDocumentMoniker": "StudentsWebApp.csproj",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\StudentsWebApp.csproj",
+              "RelativeToolTip": "StudentsWebApp.csproj",
+              "ViewState": "AgIAABEAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-30T21:08:57.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Enrollment.cs",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Models\\Enrollment.cs",
+              "RelativeDocumentMoniker": "Models\\Enrollment.cs",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Models\\Enrollment.cs",
+              "RelativeToolTip": "Models\\Enrollment.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAIBIwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T21:02:04.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Data\\SeedData.cs",
+              "RelativeDocumentMoniker": "Data\\SeedData.cs",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Data\\SeedData.cs",
+              "RelativeToolTip": "Data\\SeedData.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAIBJwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T21:02:20.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "Models\\Course.cs",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Models\\Course.cs",
+              "RelativeToolTip": "Models\\Course.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAIBIwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T21:01:50.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Models\\Student.cs",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Models\\Student.cs",
+              "RelativeToolTip": "Models\\Student.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAIBIwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T21:01:43.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAsAAAAAAAAAAABBwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-30T21:05:44.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAABBwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T21:05:40.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "welcome-banner.svg",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\wwwroot\\images\\welcome-banner.svg",
+              "RelativeDocumentMoniker": "wwwroot\\images\\welcome-banner.svg",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\wwwroot\\images\\welcome-banner.svg",
+              "RelativeToolTip": "wwwroot\\images\\welcome-banner.svg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAQESURBVDhPrZRdbJNVHMZ/b/u26xfUbqPYbd2wIKxsbGDYpk6joISJCuIHRkyMVxpDNBpjQjDRZFfeaFiI3ojGS00MshgvIEQkYyTAnJMs4yPb2Nqt27p17d5\u002B0L7v23O8WDc28JIneXK\u002B/ufJ\u002BZ/znD88SEgplXvnurq6jjc2Nn5UWkdKuRQLgBCCfD5PNpvtPnr06JFoNBpbrXAPurq6hoQQolgs/i9N0xQDAwOir69PnDhx4tdwOLxl5X7rygFAR0fHkba2tkohwdRTiNw1lMwP6DM/Y0z9AcDwhMHOljacTmfIbrfXTE5OXkskEon7BO2tbyr1za1HbuTKKm9N9rLW/A7nzPeYsbOgbEHIIGb8EtFZqNvcis/nU10u16by8vLg9evXL6bT6fSioKLgfmy/r/bF975cE6h9viVss\u002B9efxzv9BkGRrfzm/YxI2WH2da8DzE7RMZwc7F/jP7\u002BfjRNs/p8vvCFCxd\u002BSaVSMRXA0bjXW3fgw8\u002Be21nz/mvbRlw7xeckbubozR7jVugVorqTSyPTZI0xXvc3UN\u002B8kRr86LqOx\u002BNhcHBwOUsLgL/jg/a28Lq3DzVcXtuS\u002B1RZGMgzqXSSW3cQWxbchknthiquzhbpST6CsqaWysoKAoEAXq8Xq9W67AILQF3Ac/Dl\u002BqGKJuMbZa7PwNX0E9seP8ihHQHeaqokMzWLz16G4nbSl7Axl7eUziNhhbUAVICt61JPP\u002BH90ZkZdfCt8QUTf9kwzH8RUiIR5IsqFaoFm93G6GyBZFqnaq0DKQHlrkcB1KqAan\u002B36UyNLTKinLd8Jd0te5SQtLAYTUlUYtzR0XWDgmliSllalsh7PoBl4kbtgc3i97IrmcNyqGJv8cqlm1KOjiNGxigO36Y4fBsxfBslOk51YZ5ngx78HntJbPUvAlClFntjZry6cL64CyMrVbfTZmkPVSo7qt14HSpa3uDyWJJIMgdSEvS58DjUpQQW73EF1PxEvj2ZLfuzd1rdWqum6taHqpWzUznO3ppB6gaqXaXoqSBZdDEfn\u002BcFi4LNcrcELKW8BIu5oDj3HSscjk3PfX1zaDQxPpWWunsN1G5A2fQoheo64lIhHk8Qcpi81Lgeu3Xple\u002BH9dg7\u002BJ95OBm62nujpy5gMzIpo17LCPdEfIHEXIo7iXls6QUaHlL5ZNdGyt12UJRlyyiKQiQS4fTp0yc1TYtZN1RxOTbN7rB95pnqeM9goKbZtefJp\u002Br9tiJbvCqtVW72N/h5dXsVDpu6eIySXQAUi4VIJEp3d/dJTdPuL2WdnZ09QghhGEaJujD0RerLLCy3hmGIc\u002BfOiWAw2MKSsVdCSvn3qVOn2kt9pJQIIVYV2pUE0DTtH2B\u002BtdIDwn\u002B7nChdLXVvTAAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-07-30T21:05:10.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-07-30T21:05:03.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SearchBox.razor",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Shared\\Components\\SearchBox.razor",
+              "RelativeDocumentMoniker": "Shared\\Components\\SearchBox.razor",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Shared\\Components\\SearchBox.razor",
+              "RelativeToolTip": "Shared\\Components\\SearchBox.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-30T21:04:34.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EnrollmentPage.razor",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Pages\\Enrollments\\EnrollmentPage.razor",
+              "RelativeDocumentMoniker": "Pages\\Enrollments\\EnrollmentPage.razor",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Pages\\Enrollments\\EnrollmentPage.razor",
+              "RelativeToolTip": "Pages\\Enrollments\\EnrollmentPage.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-30T21:03:57.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CourseForm.razor",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Pages\\Courses\\CourseForm.razor",
+              "RelativeDocumentMoniker": "Pages\\Courses\\CourseForm.razor",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Pages\\Courses\\CourseForm.razor",
+              "RelativeToolTip": "Pages\\Courses\\CourseForm.razor",
+              "ViewState": "AgIAAAIAAAAAAAAAAABBwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-30T21:03:51.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ManageCourses.razor",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Pages\\Courses\\ManageCourses.razor",
+              "RelativeDocumentMoniker": "Pages\\Courses\\ManageCourses.razor",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Pages\\Courses\\ManageCourses.razor",
+              "RelativeToolTip": "Pages\\Courses\\ManageCourses.razor",
+              "ViewState": "AgIAAAcAAAAAAAAAAABBwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-30T21:03:39.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StudentForm.razor",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Pages\\Students\\StudentForm.razor",
+              "RelativeDocumentMoniker": "Pages\\Students\\StudentForm.razor",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Pages\\Students\\StudentForm.razor",
+              "RelativeToolTip": "Pages\\Students\\StudentForm.razor",
+              "ViewState": "AgIAAAIAAAAAAAAAAABBwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-30T21:03:28.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ManageStudents.razor",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Pages\\Students\\ManageStudents.razor",
+              "RelativeDocumentMoniker": "Pages\\Students\\ManageStudents.razor",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Pages\\Students\\ManageStudents.razor",
+              "RelativeToolTip": "Pages\\Students\\ManageStudents.razor",
+              "ViewState": "AgIAAAIAAAAAAAAAAABBwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-30T21:03:13.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Pages\\Index.razor",
+              "RelativeDocumentMoniker": "Pages\\Index.razor",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Pages\\Index.razor",
+              "RelativeToolTip": "Pages\\Index.razor",
+              "ViewState": "AgIAAAMAAAAAAAAAAABBwAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-30T21:03:02.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudentsDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Data\\StudentsDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\StudentsDbContext.cs",
+              "ToolTip": "C:\\Users\\dom46\\Desktop\\CSCI213\\StudentsWebApp\\Data\\StudentsDbContext.cs",
+              "RelativeToolTip": "Data\\StudentsDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T21:02:14.139Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+﻿using System.Linq;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.DependencyInjection;
+using StudentsWebApp.Models;
+
+namespace StudentsWebApp.Data
+{
+    public static class SeedData
+    {
+        public static void Initialize(IServiceProvider serviceProvider)
+        {
+            using var context = new StudentsDbContext(
+                serviceProvider.GetRequiredService<DbContextOptions<StudentsDbContext>>());
+
+            if (context.Students.Any())
+            {
+                return;   // DB has been seeded
+            }
+
+            var students = new Student[]
+            {
+                new Student { FirstName = "John", LastName = "Doe" },
+                new Student { FirstName = "Jane", LastName = "Smith" }
+            };
+
+            context.Students.AddRange(students);
+
+            var courses = new Course[]
+            {
+                new Course { Title = "Calculus", Credits = 4 },
+                new Course { Title = "English Literature", Credits = 3 }
+            };
+
+            context.Courses.AddRange(courses);
+            context.SaveChanges();
+
+            context.Enrollments.Add(new Enrollment { StudentId = students[0].Id, CourseId = courses[0].Id, Grade = "A" });
+            context.Enrollments.Add(new Enrollment { StudentId = students[1].Id, CourseId = courses[1].Id, Grade = "B" });
+
+            context.SaveChanges();
+        }
+    }
+}
